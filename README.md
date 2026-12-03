@@ -44,5 +44,5 @@
 
 ## 反馈与支持
 如果您在使用过程中遇到任何问题，或有功能建议，请通过以下方式联系我们：
-- 电子邮件：wuunicorn@gmail.com
+- 电子邮件：hello@u3guang.xin
 - GitHub Issues
